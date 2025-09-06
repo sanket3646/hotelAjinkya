@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Reviews | Hotel Ajinkya Pure Veg</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+    /* Fade-in scroll animation */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .fade-in.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    /* Hover grow effect */
+    .hover-grow:hover {
+      transform: scale(1.05);
+      transition: transform 0.3s;
+    }
+  </style>
+</head>
+<body class="bg-gray-950 text-white font-sans">
+
+  <!-- Navbar -->
+  <nav class="flex items-center justify-between px-6 py-4 border-b border-yellow-500/30 
+              bg-white/10 backdrop-blur-md fixed w-full top-0 z-50">
+    <div class="flex items-center gap-2">
+      <img src="assets/images/logo.png" alt="Hotel Ajinkya Logo" class="h-10 w-10">
+      <span class="font-bold text-xl text-yellow-400">Hotel Ajinkya</span>
+    </div>
+    <ul class="flex gap-6 font-medium">
+      <li><a href="index.html" class="hover:text-green-400">Home</a></li>
+      <li><a href="menu.html" class="hover:text-green-400">Menu</a></li>
+      <li><a href="reviews.html" class="text-green-400 font-semibold">Reviews</a></li>
+      <li><a href="book.html" class="hover:text-green-400">Book Table</a></li>
+      <li><a href="contact.html" class="hover:text-green-400">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative h-72 flex items-center justify-center fade-in pt-24">
+    <img src="assets/images/reviews-hero.jpg" alt="Customer Reviews" class="absolute inset-0 w-full h-full object-cover opacity-40">
+    <div class="absolute inset-0 bg-gradient-to-r from-black/70 to-black/60 flex flex-col items-center justify-center text-center p-6">
+      <h1 class="text-4xl md:text-5xl font-bold text-yellow-400">Customer Reviews</h1>
+      <p class="mt-2 text-gray-300 italic">"Your feedback makes us better every day."</p>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="py-16 max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-6 text-center fade-in">
+    <a href="https://www.google.com/maps/place/Hotel+Ajinkya+Pure+Veg" target="_blank" class="bg-gray-900/60 p-6 rounded-lg border border-yellow-500/30 hover:border-green-400 transition hover-grow">
+      <h2 class="text-3xl font-bold text-green-400">⭐ 4.7/5</h2>
+      <p class="mt-2 text-gray-300">Average Rating</p>
+    </a>
+    <div class="bg-gray-900/60 p-6 rounded-lg border border-yellow-500/30 hover:border-green-400 transition hover-grow">
+      <h2 class="text-3xl font-bold text-green-400">1200+</h2>
+      <p class="mt-2 text-gray-300">Happy Customers</p>
+    </div>
+    <div class="bg-gray-900/60 p-6 rounded-lg border border-yellow-500/30 hover:border-green-400 transition hover-grow">
+      <h2 class="text-3xl font-bold text-green-400">98%</h2>
+      <p class="mt-2 text-gray-300">Satisfaction Rate</p>
+    </div>
+  </section>
+
+  <!-- Testimonial Slider -->
+  <section class="py-16 bg-gray-900/60 fade-in">
+    <h2 class="text-3xl font-bold text-center mb-8 text-yellow-400">What Our Customers Say</h2>
+    <div class="max-w-xl mx-auto relative">
+      <div id="testimonial-card" class="bg-gray-800 shadow-lg border border-yellow-500/30 rounded-lg p-6 text-center transition-all duration-500"></div>
+      <div class="flex justify-center mt-6 space-x-2">
+        <button class="dot w-3 h-3 rounded-full bg-gray-500"></button>
+        <button class="dot w-3 h-3 rounded-full bg-gray-500"></button>
+        <button class="dot w-3 h-3 rounded-full bg-gray-500"></button>
+        <button class="dot w-3 h-3 rounded-full bg-gray-500"></button>
+        <button class="dot w-3 h-3 rounded-full bg-gray-500"></button>
+        <button class="dot w-3 h-3 rounded-full bg-gray-500"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- All Reviews Section -->
+  <section class="py-16 max-w-4xl mx-auto px-4 fade-in">
+    <h2 class="text-3xl font-bold mb-6 text-center text-yellow-400">All Reviews</h2>
+    <div class="space-y-6">
+      <div class="bg-gray-900/70 border border-yellow-500/30 shadow p-4 rounded-lg">
+        <p class="italic text-gray-200">"Amazing food and great service!"</p>
+        <div class="mt-2 flex items-center justify-between text-sm text-gray-400">
+          <span>- Priya Sharma</span>
+          <span>3 days ago</span>
+        </div>
+      </div>
+      <div class="bg-gray-900/70 border border-yellow-500/30 shadow p-4 rounded-lg">
+        <p class="italic text-gray-200">"Loved the ambience and taste."</p>
+        <div class="mt-2 flex items-center justify-between text-sm text-gray-400">
+          <span>- Rahul Mehta</span>
+          <span>1 week ago</span>
+        </div>
+      </div>
+      <div class="bg-gray-900/70 border border-yellow-500/30 shadow p-4 rounded-lg">
+        <p class="italic text-gray-200">"Best restaurant in town!"</p>
+        <div class="mt-2 flex items-center justify-between text-sm text-gray-400">
+          <span>- Anjali Gupta</span>
+          <span>2 weeks ago</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Share Experience -->
+  <section class="py-20 bg-gradient-to-r from-yellow-500 to-green-500 text-center text-black fade-in">
+    <h2 class="text-3xl font-bold">Share Your Experience</h2>
+    <p class="mt-2">We'd love to hear your feedback on Google Reviews</p>
+    <a href="https://www.google.com/maps/place/Hotel+Ajinkya+Pure+Veg" target="_blank" class="mt-6 inline-block bg-black text-yellow-400 font-semibold px-6 py-3 rounded-lg shadow hover:bg-gray-800 transition hover-grow">
+      Write a Review
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-gray-300 py-12 fade-in mt-12">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between gap-6 px-6">
+      <div>
+        <h3 class="font-bold text-xl mb-2 text-yellow-400">Hotel Ajinkya Pure Veg</h3>
+        <p>123 Main Street, City</p>
+        <p>Phone: +91 9876543210</p>
+      </div>
+      <div>
+        <h3 class="font-bold mb-2 text-yellow-400">Follow Us</h3>
+        <div class="flex gap-4 text-green-400 text-lg">
+          <i class="fab fa-facebook-f hover:text-yellow-400 transition"></i>
+          <i class="fab fa-instagram hover:text-yellow-400 transition"></i>
+          <i class="fab fa-twitter hover:text-yellow-400 transition"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Fade-In Script -->
+  <script>
+    const faders = document.querySelectorAll('.fade-in');
+    const appearOptions = { threshold: 0.1, rootMargin: "0px 0px -50px 0px" };
+    const appearOnScroll = new IntersectionObserver(function(entries, observer){
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, appearOptions);
+    faders.forEach(fader => appearOnScroll.observe(fader));
+  </script>
+
+  <!-- Testimonial Slider Script -->
+  <script>
+    const testimonials = [
+      { img: "https://i.pravatar.cc/100?img=1", stars: 5, text: "The food was absolutely wonderful, from preparation to presentation!", name: "Amit Verma", time: "2 days ago" },
+      { img: "https://i.pravatar.cc/100?img=2", stars: 4, text: "Loved the service and the ambience, will visit again.", name: "Sneha Kapoor", time: "5 days ago" },
+      { img: "https://i.pravatar.cc/100?img=3", stars: 5, text: "One of the best dining experiences I’ve had recently.", name: "Rohit Yadav", time: "1 week ago" },
+      { img: "https://i.pravatar.cc/100?img=4", stars: 4, text: "Tasty food but waiting time was a little long.", name: "Nisha Malhotra", time: "2 weeks ago" },
+      { img: "https://i.pravatar.cc/100?img=5", stars: 5, text: "Perfect place for family dinners. Highly recommended!", name: "Karan Singh", time: "3 weeks ago" },
+      { img: "https://i.pravatar.cc/100?img=6", stars: 5, text: "Every dish was finger-licking good, great experience!", name: "Deepika Joshi", time: "1 month ago" }
+    ];
+
+    const testimonialCard = document.getElementById("testimonial-card");
+    const dots = document.querySelectorAll(".dot");
+    let currentIndex = 0, interval;
+
+    function renderTestimonial(index) {
+      const t = testimonials[index];
+      testimonialCard.innerHTML = `
+        <img src="${t.img}" alt="${t.name}" class="mx-auto w-20 h-20 rounded-full mb-4 border-2 border-green-400 shadow">
+        <div class="flex justify-center mb-2">${'<i class="fas fa-star text-yellow-400"></i>'.repeat(t.stars)}</div>
+        <p class="italic text-gray-200 mb-4">"${t.text}"</p>
+        <h3 class="font-semibold text-green-400">${t.name}</h3>
+        <p class="text-sm text-gray-400">${t.time}</p>
+      `;
+      dots.forEach((d, i) => {
+        d.classList.toggle("bg-green-400", i === index);
+        d.classList.toggle("bg-gray-500", i !== index);
+      });
+    }
+
+    function startSlider() {
+      interval = setInterval(() => {
+        currentIndex = (currentIndex + 1) % testimonials.length;
+        renderTestimonial(currentIndex);
+      }, 4000);
+    }
+
+    dots.forEach((dot, index) => {
+      dot.addEventListener("click", () => {
+        clearInterval(interval);
+        currentIndex = index;
+        renderTestimonial(currentIndex);
+        startSlider();
+      });
+    });
+
+    renderTestimonial(currentIndex);
+    startSlider();
+  </script>
+
+</body>
+</html>

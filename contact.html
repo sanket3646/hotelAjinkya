@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Hotel Ajinkya Pure Veg</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+    .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+    .fade-in.show { opacity: 1; transform: translateY(0); }
+    .hover-grow:hover { transform: scale(1.05); transition: transform 0.3s; }
+  </style>
+</head>
+<body class="bg-gray-950 text-white font-sans">
+
+  <!-- Navbar -->
+  <nav class="flex items-center justify-between px-6 py-4 border-b border-yellow-500/30 bg-white/10 backdrop-blur-md fixed w-full top-0 z-50">
+    <div class="flex items-center gap-2">
+      <img src="assets/images/logo.png" alt="Hotel Ajinkya Logo" class="h-10 w-10">
+      <span class="font-bold text-xl text-yellow-400">Hotel Ajinkya</span>
+    </div>
+    <ul class="flex gap-6 font-medium">
+      <li><a href="index.html" class="hover:text-green-400">Home</a></li>
+      <li><a href="menu.html" class="hover:text-green-400">Menu</a></li>
+      <li><a href="reviews.html" class="hover:text-green-400">Reviews</a></li>
+      <li><a href="book.html" class="hover:text-green-400">Book Table</a></li>
+      <li><a href="contact.html" class="text-green-400 font-semibold">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative h-72 flex items-center justify-center fade-in pt-24">
+    <img src="assets/images/hero-contact.jpg" alt="Contact Us" class="absolute inset-0 w-full h-full object-cover opacity-40">
+    <div class="absolute inset-0 bg-gradient-to-r from-black/70 to-black/60 flex flex-col items-center justify-center text-center p-6">
+      <h1 class="text-4xl md:text-5xl font-bold text-yellow-400">Contact Us</h1>
+      <p class="mt-2 text-gray-300 italic">"We’re just one call or message away"</p>
+    </div>
+  </section>
+
+  <!-- Contact Info Cards -->
+  <section class="py-16 flex flex-col items-center gap-8 fade-in">
+    <h2 class="text-3xl font-bold mb-6 text-yellow-400">Get in Touch</h2>
+    <div class="flex flex-col md:flex-row gap-6">
+      <div class="bg-gray-900/60 p-6 rounded-lg border border-yellow-500/30 shadow text-center hover-grow">
+        <i class="fas fa-map-marker-alt text-yellow-400 text-3xl mb-2"></i>
+        <h3 class="font-semibold mb-1 text-green-400">Visit Us</h3>
+        <p class="text-gray-300">123 Main Street, City</p>
+      </div>
+      <div class="bg-gray-900/60 p-6 rounded-lg border border-yellow-500/30 shadow text-center hover-grow">
+        <i class="fas fa-phone-alt text-yellow-400 text-3xl mb-2"></i>
+        <h3 class="font-semibold mb-1 text-green-400">Call Us</h3>
+        <p class="text-gray-300">+91 9876543210</p>
+      </div>
+      <div class="bg-gray-900/60 p-6 rounded-lg border border-yellow-500/30 shadow text-center hover-grow">
+        <i class="fas fa-clock text-yellow-400 text-3xl mb-2"></i>
+        <h3 class="font-semibold mb-1 text-green-400">Opening Hours</h3>
+        <p class="text-gray-300">Mon-Sun: 10:00 AM - 11:00 PM</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="py-16 fade-in">
+    <div class="max-w-5xl mx-auto bg-gray-900/60 border border-yellow-500/30 rounded-lg shadow overflow-hidden">
+      <iframe class="w-full h-96"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.11626234756!2d72.74109983142984!3d19.08219783999529!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b63f43a0971d%3A0xf4b27b4370b6e6f6!2sMumbai%2C%20Maharashtra%2C%20India!5e0!3m2!1sen!2sin!4v1693982417693!5m2!1sen!2sin"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="p-6">
+        <h3 class="text-xl font-semibold mb-2 text-yellow-400">Find Us</h3>
+        <p class="text-gray-300">Rating: ⭐ 4.5 | 120 Reviews</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Actions -->
+  <section class="py-16 fade-in">
+    <h2 class="text-3xl font-bold text-center mb-6 text-yellow-400">Quick Actions</h2>
+    <div class="flex flex-col md:flex-row justify-center gap-6">
+      <a href="book.html" class="bg-gradient-to-r from-yellow-500 to-green-400 text-black px-6 py-3 rounded-lg hover-grow font-semibold text-center">Make a Reservation</a>
+      <a href="https://goo.gl/maps/" target="_blank" class="bg-gradient-to-r from-yellow-500 to-green-400 text-black px-6 py-3 rounded-lg hover-grow font-semibold text-center">Leave a Review</a>
+    </div>
+  </section>
+
+  <!-- Connect With Us -->
+  <section class="py-16 fade-in">
+    <h2 class="text-3xl font-bold text-center mb-6 text-yellow-400">Connect With Us</h2>
+    <div class="flex flex-col md:flex-row gap-6 justify-center">
+      <div class="bg-gray-900/60 p-6 rounded-lg border border-yellow-500/30 shadow text-center hover-grow">
+        <i class="fas fa-phone-alt text-yellow-400 text-3xl mb-3"></i>
+        <h3 class="font-semibold text-green-400">Call Us</h3>
+        <p class="text-gray-300">+91 9876543210</p>
+      </div>
+      <div class="bg-gray-900/60 p-6 rounded-lg border border-yellow-500/30 shadow text-center hover-grow">
+        <i class="fab fa-whatsapp text-green-400 text-3xl mb-3"></i>
+        <h3 class="font-semibold text-green-400">WhatsApp Us</h3>
+        <a href="https://wa.me/919876543210" target="_blank" class="text-green-300 underline">Start Chat</a>
+      </div>
+      <div class="bg-gray-900/60 p-6 rounded-lg border border-yellow-500/30 shadow text-center hover-grow">
+        <i class="fas fa-map-marker-alt text-yellow-400 text-3xl mb-3"></i>
+        <h3 class="font-semibold text-green-400">Visit Us</h3>
+        <p class="text-gray-300">123 Main Street, City</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="py-16 text-center bg-gradient-to-r from-yellow-500 to-green-400 text-black fade-in">
+    <h2 class="text-3xl font-bold mb-4">Ready to Dine With Us?</h2>
+    <div class="flex justify-center gap-6">
+      <a href="book.html" class="bg-black text-yellow-400 px-6 py-3 rounded-full hover-grow font-semibold">Make Reservation</a>
+      <a href="tel:+919876543210" class="bg-black text-yellow-400 px-6 py-3 rounded-full hover-grow font-semibold">Call Now</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-gray-300 py-12 fade-in mt-12">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between gap-6 px-6">
+      <div>
+        <h3 class="font-bold text-xl mb-2 text-yellow-400">Hotel Ajinkya Pure Veg</h3>
+        <p>123 Main Street, City</p>
+        <p>Phone: +91 9876543210</p>
+      </div>
+      <div>
+        <h3 class="font-bold mb-2 text-yellow-400">Follow Us</h3>
+        <div class="flex gap-4 text-green-400 text-lg">
+          <i class="fab fa-facebook-f hover:text-yellow-400 transition"></i>
+          <i class="fab fa-instagram hover:text-yellow-400 transition"></i>
+          <i class="fab fa-twitter hover:text-yellow-400 transition"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Fade-In Script -->
+  <script>
+    const faders = document.querySelectorAll('.fade-in');
+    const appearOptions = { threshold: 0.1, rootMargin: "0px 0px -50px 0px" };
+    const appearOnScroll = new IntersectionObserver(function(entries, observer){
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, appearOptions);
+    faders.forEach(fader => appearOnScroll.observe(fader));
+  </script>
+
+</body>
+</html>
